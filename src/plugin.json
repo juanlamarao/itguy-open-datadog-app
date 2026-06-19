@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+  "type": "app",
+  "name": "Open Datadog",
+  "id": "itguy-open-datadog-app",
+  "info": {
+    "keywords": [
+      "app"
+    ],
+    "description": "",
+    "author": {
+      "name": "iTguy"
+    },
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "screenshots": [],
+    "version": "0.0.1",
+    "updated": "%TODAY%"
+  },
+  "includes": [
+    {
+      "type": "page",
+      "name": "Page One",
+      "path": "/a/%PLUGIN_ID%/one",
+      "addToNav": true,
+      "defaultNav": true
+    },
+    {
+      "type": "page",
+      "name": "Page Two",
+      "path": "/a/%PLUGIN_ID%/two",
+      "addToNav": true,
+      "defaultNav": false
+    },
+    {
+      "type": "page",
+      "name": "Page Three",
+      "path": "/a/%PLUGIN_ID%/three",
+      "addToNav": true,
+      "defaultNav": false
+    },
+    {
+      "type": "page",
+      "name": "Page Four",
+      "path": "/a/%PLUGIN_ID%/four",
+      "addToNav": true,
+      "defaultNav": false
+    },
+    {
+      "type": "datasource",
+      "name": "Open Datadog Datasource",
+      "path": "datasource/plugin.json"
+    }
+  ],
+  "dependencies": {
+    "grafanaDependency": ">=11.6.14",
+    "plugins": []
+  }
+}

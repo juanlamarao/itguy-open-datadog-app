@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+  "type": "datasource",
+  "name": "Open Datadog Datasource",
+  "id": "itguy-open-datadog-datasource",
+  "metrics": true,
+  "backend": true,
+  "executable": "gpx_open_datadog_datasource",
+  "info": {
+    "description": "",
+    "author": {
+      "name": "iTguy"
+    },
+    "keywords": [
+      "datasource"
+    ],
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "links": [],
+    "screenshots": [],
+    "version": "0.0.1",
+    "updated": "%TODAY%"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=11.6.14",
+    "plugins": []
+  }
+}

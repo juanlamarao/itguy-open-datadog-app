@@ -1,0 +1,26 @@
+services:
+  grafana:
+    user: root
+    container_name: 'itguy-open-datadog-app'
+
+    build:
+      context: .
+      args:
+        grafana_image: ${GRAFANA_IMAGE:-grafana}
+        grafana_version: ${GRAFANA_VERSION:-11.6.14}
+        development: ${DEVELOPMENT:-true}
+        anonymous_auth_enabled: ${ANONYMOUS_AUTH_ENABLED:-true}
+    ports:
+      - 3000:3000/tcp
+    volumes:
+      - ../dist:/var/lib/grafana/plugins/itguy-open-datadog-app
+      - ../provisioning:/etc/grafana/provisioning
+      - ..:/root/itguy-open-datadog-app
+
+    environment:
+      NODE_ENV: development
+      GF_LOG_FILTERS: plugin.itguy-open-datadog-app:debug plugin.itguy-open-datadog-datasource:debug
+      GF_LOG_LEVEL: debug
+      GF_DATAPROXY_LOGGING: 1
+      GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS: itguy-open-datadog-app,itguy-open-datadog-datasource
+      GF_DEFAULT_APP_MODE: development
