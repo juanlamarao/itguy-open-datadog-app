@@ -16,7 +16,7 @@
       "large": "img/logo.svg"
     },
     "screenshots": [],
-    "version": "0.0.1",
+    "version": "0.1.0",
     "updated": "%TODAY%"
   },
   "includes": [
@@ -52,6 +52,11 @@
       "type": "datasource",
       "name": "Open Datadog Datasource",
       "path": "datasource/plugin.json"
+    },
+    {
+      "type": "panel",
+      "name": "Open Datadog Monitors",
+      "path": "panel/plugin.json"
     }
   ],
   "dependencies": {

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+  "type": "panel",
+  "name": "Open Datadog Monitors",
+  "id": "itguy-open-datadog-monitors-panel",
+  "info": {
+    "description": "Painel de visibilidade operacional para monitores do Datadog",
+    "author": {
+      "name": "iTGuy Serviços e Tecnologia"
+    },
+    "keywords": [
+      "datadog",
+      "monitors",
+      "alerts",
+      "noc",
+      "sre"
+    ],
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "links": [],
+    "screenshots": [],
+    "version": "0.1.0",
+    "updated": "%TODAY%"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=11.6.14",
+    "plugins": []
+  }
+}
