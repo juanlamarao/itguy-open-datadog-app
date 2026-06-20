@@ -21,6 +21,7 @@ export const copyFilePatterns = [
   // references img/logo.svg relative to dist/datasource, so we must copy
   // src/datasource/img/* to dist/datasource/img/* during the webpack build.
   { from: 'datasource/img', to: 'datasource/img', noErrorOnMissing: true },
+  { from: 'panel/img', to: 'panel/img', noErrorOnMissing: true },
   ...screenshotPaths.map((screenshotPath) => ({
     from: screenshotPath,
     to: screenshotPath,

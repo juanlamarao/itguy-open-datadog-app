@@ -51,7 +51,7 @@ const SEARCH_TYPE_OPTIONS: SearchTypeOption[] = [
 ];
 
 const RESULT_TYPE_OPTIONS: Array<SelectableValue<DatadogMonitorResultType>> = [
-  { label: 'Monitors list', value: 'monitors_list' },
+  { label: 'Monitors List', value: 'monitors_list' },
   { label: 'Count by Status', value: 'count_by_status' },
   { label: 'Count by Type', value: 'count_by_type' },
   { label: 'Count by Tag', value: 'count_by_tag' },

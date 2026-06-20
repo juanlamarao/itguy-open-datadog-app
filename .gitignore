@@ -55,6 +55,7 @@ ci/
 scripts/fix_datasource_logo.sh
 scripts/remove_app_configuration_tab.sh
 scripts/copy-datasource-assets.mjs
+scripts/*
 
 # Backup / old files
 *.bak
